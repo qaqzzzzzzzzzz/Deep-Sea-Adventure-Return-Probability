@@ -24,7 +24,6 @@ These are associations within the modeled game and its assumptions. The probabil
 ## Project materials
 
 - Final report: [Group36 Final Report.pdf](Group36%20Final%20Report.pdf)
-- Presentation: [Group36_presentation.pdf](Group36_presentation.pdf)
 - 32-space methods and findings: [32_space_findings_and_methods.md](32_space_findings_and_methods.md)
 - 32-space heatmap: [32_space_heatmap.png](32_space_heatmap.png)
 - 32-space violin plot: [32_space_violin_plot.png](32_space_violin_plot.png)
